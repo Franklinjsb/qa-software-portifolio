@@ -1,6 +1,6 @@
 # Registro de esclarecimentos — Product Owner
 
-##Identificação
+## Identificação
 - Requisito: REQ-001
 - Ambiente: QA
 - Versão: 1.0.0
@@ -27,7 +27,7 @@ O sistema deverá apresentar ao usuário a seguinte mensagem:
 A mensagem deverá ser apresentada por meio de uma notificação na própria tela de retirada, após a tentativaa de operação recusada.
 A retirada recusada não pode alterar o saldo do material.
 
-
 ## Impacto nos testes:
+O CT02 apresentou comportamento do sistema com a recusa e informação ao usuário, conforme definido pelo PO.
 
-## Status: Esclarecido
+Status: Esclarecido
