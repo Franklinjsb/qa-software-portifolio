@@ -52,6 +52,9 @@ Status: Esclarecido
 ## Contexto:
 Durante a preparação e execução do CT04, foi necessário validar o comportamento esperado para uma solicitação de retirada com quantidade igual a zero.
 
+## Questionamento:
+Qual o comportamento do sistema com relação ao resultado esperado quando uma solicitação for igual a zero? Como o testador pode observar e confirmar esse comportamento no resultado do teste?
+
 ## Esclarecimento do PO:
 O sistema deve recusar a operação e apresentar a mensagem "Retirada não realizada. A quantidade solicitada deve ser maior que zero." na tela de retirada, mantendo o saldo original sem alteração.
 
@@ -63,12 +66,15 @@ Status: Esclarecido.
 ## ESCL-004 — Comportamento do sistema para retirada total do saldo disponível
 
 ## Contexto:  
-Durante a preparação e execução do CT04, foi necessário validar o comportamento esperado para uma solicitação de retirada com quantidade igual a zero.
+Foi elaborado uma condição de teste onde a operação de retirada solicitava todo o saldo disponível do material. O objetivo era observar o comportamento do material no sistema com relação a tela de consulta de estoque.
+
+## Questionamento:
+Qual deve ser o comportamento de um material na tela de consulta de estoque, quando o saldo for igual a zero. O material deve continuar listado exibindo saldo zero? ou deve deixar de aparecer na consulta? 
 
 ## Esclarecimento do PO:
-O sistema deve recusar a operação e apresentar a mensagem "Retirada não realizada. A quantidade solicitada deve ser maior que zero." na tela de retirada, mantendo o saldo original sem alteração.
+O material deve continuar listado na tela de consulta de estoque, mesmo quando seu saldo for igual a zero. A consulta deve exibir o material Scanner com saldo registrado de 0 unidades após a retirada total do estoque disponível.
 
 ## Impacto nos testes:
-O CT04 verifica a recusa da operação, a apresentação da mensagem específica e a preservação do saldo de estoque.
+O CT03 verifica a permanência do material listado na tela de consulta de estoque, apresentando o saldo igual a zero no estoque.
 
 Status: Esclarecido.
