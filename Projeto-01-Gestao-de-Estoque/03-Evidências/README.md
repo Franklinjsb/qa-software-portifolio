@@ -1,0 +1,20 @@
+# Evidências de Teste — Projeto 01
+
+## Objetivo
+
+Organizar e identificar as evidências associadas à execução dos casos de teste do requisito REQ-001.
+
+## Organização
+
+As evidências devem ser identificadas pelo caso de teste correspondente e pela sequência de execução, permitindo relacionar o registro visual ao procedimento e ao resultado obtido.
+
+## Convenção de identificação
+
+- CT01-EV01: Evidência associada ao CT01.
+- CT02-EV01: Evidência associada ao CT02.
+- CT03-EV01: Evidência associada ao CT03.
+- CT04-EV01: Evidência associada ao CT04.
+
+## Observação
+
+Este projeto possui caráter demonstrativo e utiliza sistema, dados e ambiente fictícios. As evidências visuais, quando incluídas, devem corresponder à execução simulada dos cenários documentados.
