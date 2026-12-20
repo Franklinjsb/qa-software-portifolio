@@ -39,11 +39,11 @@ Como o usuário pode verificar ou atestar que o sistema recusou a retirada?
 Quando a quantidade solicitada for superior ao saldo disponível, o sistema deve recusar a operação e informar o usuário.
 O sistema deverá apresentar ao usuário a seguinte mensagem:
 "Retirada não realizada. Saldo insuficiente em estoque."
-A mensagem deverá ser apresentada por meio de uma notificação na própria tela de retirada, após a tentativaa de operação recusada.
+A mensagem deverá ser apresentada por meio de uma notificação na própria tela de retirada, após a tentativa de operação recusada.
 A retirada recusada não pode alterar o saldo do material.
 
 ## Impacto nos testes:
-O CT02 apresentou comportamento do sistema com a recusa e informação ao usuário, conforme definido pelo PO.
+O CT02 apresentou comportamento do sistema com a recusa e informação ao usuário e a permanência do saldo inalterado no estoque, conforme definido pelo PO.
 
 Status: Esclarecido
 
@@ -66,10 +66,10 @@ Status: Esclarecido.
 ## ESCL-004 — Comportamento do sistema para retirada total do saldo disponível
 
 ## Contexto:  
-Foi elaborado uma condição de teste onde a operação de retirada solicitava todo o saldo disponível do material. O objetivo era observar o comportamento do material no sistema com relação a tela de consulta de estoque.
+Foi elaborada uma condição de teste onde a operação de retirada solicitava todo o saldo disponível do material. O objetivo era observar o comportamento do material no sistema com relação à tela de consulta de estoque.
 
 ## Questionamento:
-Qual deve ser o comportamento de um material na tela de consulta de estoque, quando o saldo for igual a zero. O material deve continuar listado exibindo saldo zero? ou deve deixar de aparecer na consulta? 
+Qual deve ser o comportamento de um material na tela de consulta de estoque, quando o saldo for igual a zero. O material deve continuar listado exibindo saldo zero, ou deve deixar de aparecer na consulta? 
 
 ## Esclarecimento do PO:
 O material deve continuar listado na tela de consulta de estoque, mesmo quando seu saldo for igual a zero. A consulta deve exibir o material Scanner com saldo registrado de 0 unidades após a retirada total do estoque disponível.
