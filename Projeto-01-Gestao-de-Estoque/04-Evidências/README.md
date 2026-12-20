@@ -18,3 +18,7 @@ As evidências devem ser identificadas pelo caso de teste correspondente e pela 
 ## Observação
 
 Este projeto possui caráter demonstrativo e utiliza sistema, dados e ambiente fictícios. As evidências visuais, quando incluídas, devem corresponder à execução simulada dos cenários documentados.
+
+## Evidências
+
+- [CT01— Retirada realizada e saldo atualizado](../03-Evidencias/CT01-EV01.png)
