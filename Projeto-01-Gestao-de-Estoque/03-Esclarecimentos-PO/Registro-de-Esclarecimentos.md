@@ -10,11 +10,26 @@
 Registrar os esclarecimentos obtidos durante as atividades de: Análise, Modelagem, Implementação e Execução dos testes.
 Documentando decisões que contribuíram para interpretação dos requisitos, preparação dos testes e validação dos resultados. 
 
-## ESCL-001—Comportamento do sistema para retirada recusada.
+## ESCL-001 — Mensagem de confirmação de retirada
 
 ## Contexto:
-Durante a elaboração dos casos de testes foi observada a necessidade de esclarecimento quanto ao comportamento do sistema
-para uma retirada recusada, no contexto da visualização do estado decorrente desta operação.
+Durante a execução do CT01, foi observada uma diferença na pontuação da mensagem de confirmação apresentada pelo sistema.
+
+## Questionamento:
+A mensagem de confirmação da retirada precisa apresentar pontuação específica para ser considerada válida?
+
+## Esclarecimento do PO:
+A mensagem deve comunicar o sucesso da operação, sem obrigatoriedade de pontuação específica.
+
+## Impacto nos testes:
+O CT01 e o CT03 consideram válida a mensagem que comunica o sucesso da retirada, independentemente da pontuação final.
+
+Status: Esclarecido.
+
+## ESCL-002 — Comportamento do sistema para retirada recusada.
+
+## Contexto:
+Durante a elaboração dos caso de teste CT02, foi observada a necessidade de esclarecimento quanto ao comportamento do sistema para uma retirada recusada, no contexto da visualização do estado decorrente desta operação.
 
 ## Questionamento:
 Qual o comportamento do sistema para uma retirada recusada em uma solicitação superior ao saldo disponível, no contexto de visualização do estado decorrente dessa ação?
@@ -31,3 +46,29 @@ A retirada recusada não pode alterar o saldo do material.
 O CT02 apresentou comportamento do sistema com a recusa e informação ao usuário, conforme definido pelo PO.
 
 Status: Esclarecido
+
+## ESCL-003 — Recusa por quantidade igual a zero
+
+## Contexto:
+Durante a preparação e execução do CT04, foi necessário validar o comportamento esperado para uma solicitação de retirada com quantidade igual a zero.
+
+## Esclarecimento do PO:
+O sistema deve recusar a operação e apresentar a mensagem "Retirada não realizada. A quantidade solicitada deve ser maior que zero." na tela de retirada, mantendo o saldo original sem alteração.
+
+## Impacto nos testes:
+O CT04 verifica a recusa da operação, a apresentação da mensagem específica e a preservação do saldo de estoque.
+
+Status: Esclarecido.
+
+## ESCL-004 — Comportamento do sistema para retirada total do saldo disponível
+
+## Contexto:  
+Durante a preparação e execução do CT04, foi necessário validar o comportamento esperado para uma solicitação de retirada com quantidade igual a zero.
+
+## Esclarecimento do PO:
+O sistema deve recusar a operação e apresentar a mensagem "Retirada não realizada. A quantidade solicitada deve ser maior que zero." na tela de retirada, mantendo o saldo original sem alteração.
+
+## Impacto nos testes:
+O CT04 verifica a recusa da operação, a apresentação da mensagem específica e a preservação do saldo de estoque.
+
+Status: Esclarecido.
