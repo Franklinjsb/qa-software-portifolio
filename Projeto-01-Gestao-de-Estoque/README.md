@@ -31,7 +31,7 @@ A suíte de testes contempla os seguintes cenários relacionados ao requisito RE
 
 - [Requisitos e critérios de aceitação](01-Requisitos/)
 - [Casos de teste](02-Casos-de-Teste/)
-- [Evidências dos testes](03-Evidencias/)
+- [Evidências dos testes](03-Evidências/)
 - [Registro de esclarecimentos com o PO](04-Esclarecimentos-PO/)
-- [Relatório de execução da suíte](05-Relatorios/)
+- [Relatório de execução da suíte](05-Relatórios/)
 
