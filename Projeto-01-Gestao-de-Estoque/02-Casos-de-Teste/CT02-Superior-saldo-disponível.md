@@ -10,7 +10,7 @@
 
 
 ## Rastreabilidade
-CT02 -> verifica REQ-001 -> cobre Cirtérios de Aceitação: CA-03; CA-04; CA-05;CA-06.
+CT02 -> verifica REQ-001 -> cobre Critérios de Aceitação: CA-03; CA-04; CA-05;CA-06.
 
 ## Objetivo
 Verificar o comportamento do sistema para uma solicitação de retirada cuja quantidade solicitada é maior que o saldo disponível em estoque.
@@ -45,7 +45,7 @@ Verificar o comportamento do sistema para uma solicitação de retirada cuja qua
 ## Resultado obtido
 - RE01. O sistema recusou a retirada.
 - RE02. O sistema informou o usuário após a recusa, apresentando a mensagem na tela de retirada.
-- RE03. O sistema não alterou o saldo disponível na tela de retirada.
+- RE03. O sistema não alterou o saldo disponível de 2 unidades, na tela de retirada.
 - RE04. Consulta de estoque mostra Scanner com saldo de 2 unidades após a retirada recusada.
 
 
