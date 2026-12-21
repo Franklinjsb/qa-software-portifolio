@@ -25,6 +25,7 @@ Este projeto possui caráter demonstrativo e utiliza sistema, dados e ambiente f
 - [CT01— Resultados-Retirada com saldo suficiente](../04-Evidências/CT01-Evidências-Resultados-Retirada-com-saldo-suficiente.png)
 - [CT02— Procedimentos-Retirada superior ao saldo disponível](../04-Evidências/CT02-Evidências-Procedimentos-Retirada-superior-ao-saldo-disponível.png)
 - [CT02— Resultados-Retirada superior ao saldo disponível](../04-Evidências/CT02-Evidências-Retirada-superior-ao-saldo-disponível.png)
+- [CT03— Procedimentos-Retirada superior ao saldo disponível](../04-Evidências/CT03-Evidências-Procedimentos-Retirada-total-do-saldo-disponível.png)
 
 
 
