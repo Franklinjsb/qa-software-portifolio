@@ -26,3 +26,12 @@ A suíte de testes contempla os seguintes cenários relacionados ao requisito RE
 | CT03 | [Retirada total do saldo disponível](/Projeto-01-Gestao-de-Estoque/02-Casos-de-Teste/CT03-Retirada-total-saldo.md) | Operação permitida e material mantido na consulta com saldo zero. |
 | CT04 | [Retirada inválida com quantidade igual a zero](/Projeto-01-Gestao-de-Estoque/02-Casos-de-Teste/CT04-Retirada-inválida-zero.md) | Operação recusada e saldo preservado. |
 
+
+## Artefatos do projeto
+
+- [Requisitos e critérios de aceitação](01-Requisitos/)
+- [Casos de teste](02-Casos-de-Teste/)
+- [Evidências dos testes](03-Evidencias/)
+- [Registro de esclarecimentos com o PO](04-Esclarecimentos-PO/)
+- [Relatório de execução da suíte](05-Relatorios/)
+
