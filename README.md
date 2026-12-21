@@ -27,7 +27,7 @@ Projeto demonstrativo com foco na análise de requisitos e nos testes funcionais
 
 ## Certificações
 
-Consulte a pasta [Certificações](Certificacoes/) para conhecer as certificações e qualificações relevantes à minha formação profissional.
+Consulte a pasta [Certificações](Certificações) para conhecer as certificações e qualificações relevantes à minha formação profissional.
 
 ## Metodologia
 
