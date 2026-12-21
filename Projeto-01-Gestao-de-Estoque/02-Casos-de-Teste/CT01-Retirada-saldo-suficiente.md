@@ -47,7 +47,7 @@ específica.
 ## Resultado obtido
 - RE01. O sistema permite a retirada.
 - RE02. O sistema confirmou a operação apresentando a mensagem comunicando o sucesso da retirada, em conformidade com o esclarecimento do PO.
-- RE03. O sistema atualiza o saldo na tela de retirada.
+- RE03. O sistema atualiza o saldo na tela de retirada para 2 unidades.
 - RE04. Consulta de estoque mostra Scanner com saldo de 2 unidades.
 
 
