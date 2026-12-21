@@ -28,3 +28,21 @@ A suíte de testes contempla os seguintes cenários relacionados ao requisito RE
 | CT04 | Retirada inválida com quantidade igual a zero | Operação recusada e saldo preservado. |
 
 A execução está restrita aos cenários descritos nos casos de teste CT01, CT02, CT03 e CT04, não representando uma validação integral de todas as funcionalidades do sistema de gestão de estoque.
+
+## 4. Resumo da execução
+
+| Indicador | Quantidade |
+|---|---:|
+| Casos de teste planejados | 4 |
+| Casos de teste executados | 4 |
+| Casos de teste aprovados | 4 |
+| Casos de teste reprovados | 0 |
+| Casos de teste não executados | 0 |
+
+### Resultado da suíte
+
+- Taxa de execução: 100%.
+- Taxa de aprovação: 100%.
+- Taxa de reprovação: 0%.
+
+Todos os casos de teste previstos na suíte foram executados e aprovados, considerando os critérios de aceitação e os esclarecimentos registrados para o requisito REQ-001.
