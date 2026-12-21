@@ -21,7 +21,7 @@ A suíte de testes contempla os seguintes cenários relacionados ao requisito RE
 
 | Caso de teste | Cenário | Resultado esperado |
 |---|---|---|
-| CT01 |[Retirada com saldo suficiente](/02-Casos-de-Teste/CT01-Retirada-saldo-suficiente.md) | Operação permitida e saldo atualizado. |
+| CT01 |[Retirada com saldo suficiente](../02-Casos-de-Teste/CT01-Retirada-saldo-suficiente.md) | Operação permitida e saldo atualizado. |
 | CT02 | Retirada superior ao saldo disponível | Operação recusada e saldo preservado. |
 | CT03 | Retirada total do saldo disponível | Operação permitida e material mantido na consulta com saldo zero. |
 | CT04 | Retirada inválida com quantidade igual a zero | Operação recusada e saldo preservado. |
