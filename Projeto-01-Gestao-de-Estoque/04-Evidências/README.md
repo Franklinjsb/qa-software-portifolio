@@ -22,3 +22,6 @@ Este projeto possui caráter demonstrativo e utiliza sistema, dados e ambiente f
 ## Evidências
 
 - [CT01— Retirada com saldo suficiente](../04-Evidências/CT01-Evidências-Resultados-Retirada-com-saldo-suficiente.png)
+- [CT02— Retirada superior ao saldo disponível](../04-Evidências/CT02-Evidências-Retirada-superior-ao-saldo-disponível.png)
+
+
