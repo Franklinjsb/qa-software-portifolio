@@ -1,2 +1,36 @@
-# qa-software-portifolio
-Portifólio de QA de Software com planos de teste, casos de testes, aplicação de técnicas CTFL, execução de testes e documentação de defeitos.
+# Portfólio de QA de Software
+
+Portfólio profissional voltado à demonstração de conhecimentos e habilidades em **Quality Assurance (QA) de Software**, com foco em testes manuais, análise de requisitos, elaboração de casos de teste, aplicação de técnicas de teste e documentação dos resultados.
+
+## Objetivo
+
+Demonstrar conhecimentos e competências em QA de Software por meio de atividades práticas, documentadas e organizadas em projetos.
+
+## Competências demonstradas
+
+- Análise e interpretação de requisitos.
+- Elaboração e revisão de critérios de aceitação.
+- Técnicas de teste conforme o syllabus CTFL.
+- Elaboração e execução de casos de teste.
+- Registro e análise de resultados.
+- Identificação, documentação e acompanhamento de defeitos.
+- Rastreabilidade entre requisitos, critérios de aceitação e casos de teste.
+- Documentação de produtos de trabalho de QA.
+
+## Projetos
+
+### Projeto 01 — Sistema de Gestão de Estoque
+
+Projeto demonstrativo com foco na análise de requisitos e nos testes funcionais de um processo de retirada de materiais do estoque.
+
+[ Acessar o Projeto 01 ](Projeto-01-Gestao-de-Estoque/)
+
+## Certificações
+
+Consulte a pasta [Certificações](Certificacoes/) para conhecer as certificações e qualificações relevantes à minha formação profissional.
+
+## Metodologia
+
+Os produtos de trabalho deste portfólio são desenvolvidos por meio de atividades práticas simuladas, com apoio de Inteligência Artificial (IA) na condução das interações e na revisão dos artefatos. As análises, decisões e validações são conduzidas pelo autor.
+
+Os projetos utilizam sistemas, dados e ambientes fictícios, com finalidade demonstrativa, não representando testes executados em sistemas reais.
