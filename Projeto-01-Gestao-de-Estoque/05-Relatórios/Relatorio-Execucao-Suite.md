@@ -58,3 +58,19 @@ O esclarecimento estabeleceu que a mensagem deveria comunicar o sucesso da opera
 Após a análise, a ocorrência foi considerada uma divergência de interpretação, não caracterizando defeito do sistema nem resultando em reprovação do caso de teste.
 
 Não foram registrados outros incidentes ou desvios durante a execução dos casos CT01, CT02, CT03 e CT04.
+
+## 6. Conclusão
+
+A suíte de testes referente ao requisito REQ-001 foi executada integralmente no ambiente QA, contemplando os quatro casos de teste definidos.
+
+Todos os casos foram aprovados, sem incidentes ou divergências significativas. Durante a execução, foi identificada uma anomalia pontual, posteriormente esclarecida pelo PO, que não resultou na reprovação de nenhum caso de teste.
+
+Com base nos resultados obtidos, considera-se satisfatório o comportamento do sistema nos cenários cobertos pela suíte.
+
+## 7. Encerramento
+
+A execução da suíte de testes do requisito REQ-001 foi concluída. Os quatro casos de teste foram executados e aprovados, com os resultados devidamente registrados.
+
+A atividade de testes referente ao requisito é considerada encerrada no escopo definido, ficando os artefatos produzidos disponíveis para consulta e rastreabilidade no projeto.
+
+**Status final: SUÍTE DE TESTES EXECUTADA E APROVADA.**
