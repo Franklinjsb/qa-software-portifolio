@@ -46,3 +46,15 @@ A execução está restrita aos cenários descritos nos casos de teste CT01, CT0
 - Taxa de reprovação: 0%.
 
 Todos os casos de teste previstos na suíte foram executados e aprovados, considerando os critérios de aceitação e os esclarecimentos registrados para o requisito REQ-001.
+
+## 5. Incidentes e desvios identificados
+
+Durante a execução do CT01, foi observada uma diferença na pontuação da mensagem de confirmação apresentada pelo sistema.
+
+A ocorrência foi registrada e submetida a esclarecimento junto ao papel de Product Owner (PO), conforme documentado em ESCL-001 — Mensagem de confirmação de retirada.
+
+O esclarecimento estabeleceu que a mensagem deveria comunicar o sucesso da operação, sem obrigatoriedade de pontuação específica.
+
+Após a análise, a ocorrência foi considerada uma divergência de interpretação, não caracterizando defeito do sistema nem resultando em reprovação do caso de teste.
+
+Não foram registrados outros incidentes ou desvios durante a execução dos casos CT01, CT02, CT03 e CT04.
