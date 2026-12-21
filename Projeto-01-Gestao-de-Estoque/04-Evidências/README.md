@@ -10,10 +10,15 @@ As evidências devem ser identificadas pelo caso de teste correspondente e pela 
 
 ## Convenção de identificação
 
-- CT01-EV01: Evidência associada ao CT01.
-- CT02-EV01: Evidência associada ao CT02.
-- CT03-EV01: Evidência associada ao CT03.
-- CT04-EV01: Evidência associada ao CT04.
+- CT01-Procedimentos: Evidência associada ao CT01.
+- CT01-Resultados: Evidência associada ao CT01.
+- CT02-Procedimentos: Evidência associada ao CT02.
+- CT02-Resultados: Evidência associada ao CT02.
+- CT03-Procedimentos: Evidência associada ao CT03.
+- CT03-Resultados: Evidência associada ao CT03.
+- CT04-Procedimentos: Evidência associada ao CT04.
+- CT04-Resultados: Evidência associada ao CT04.
+
 
 ## Observação
 
