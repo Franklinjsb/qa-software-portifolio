@@ -2,7 +2,7 @@
 
 ## 1. Visão do Sistema
 
-O Sistema de Gestão de Pedidos de Compras tem como objetivo permitir o registro, gerenciamento e acompanhamento
+O Sistema de Gestão de Pedidos de Compra tem como objetivo permitir o registro, gerenciamento e acompanhamento
 de pedidos de compra. Comtemplando validação de dados, aplicação de condições comerciais, aprovação e ciclo de vida de pedidos. 
 
 ## 2. Objetivo do Projeto QA
@@ -27,4 +27,5 @@ O escopo inicial contempla as funcionalidades de:
 
 ## 4. Abordagem
 Projeto desenvolvido em ambiente fictício e simulado, com requisitos, dados e comportamentos definidos para fins de práticas de QA.
+
 Atividades conduzidas com base nos princípios e técnicas de teste do CTFL.
