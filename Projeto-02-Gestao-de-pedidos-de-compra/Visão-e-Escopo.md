@@ -15,4 +15,16 @@ O projeto tem como objetivo demonstrar a aplicação prática de técnicas de te
 - Tabela de Decisão
 - Teste de Transição de Estados.
 
-## 2. 
+## 3. Escopo inicial
+O escopo inicial contempla as funcionalidades de:
+
+- Cadastro de pedidos de compra.
+- Validação dos dados de quantidade.
+- Aplicação de condições comerciais.
+- Aprovação e rejeição de pedidos.
+- Acompanhamento de pedidos.
+- Cancelamento e conclusão de pedidos.
+
+## 4. Abordagem
+Projeto desenvolvido em ambiente fictício e simulado, com requisitos, dados e comportamentos definidos para fins de práticas de QA.
+Atividades conduzidas com base nos princípios e técnicas de teste do CTFL.
