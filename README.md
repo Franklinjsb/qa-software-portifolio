@@ -25,6 +25,12 @@ Projeto demonstrativo com foco na análise de requisitos e nos testes funcionais
 
 [ Acessar o Projeto 01 ](Projeto-01-Gestao-de-Estoque/)
 
+### Projeto 02 — Sistema de Gestão de Pedidos de Compra
+
+Projeto demonstrativo com foco na análise de requisitos e testes funcionais, direcionado a aplicação de técnicas de teste para validação do ciclo de pedidos.
+
+[ Acessar o Projeto 02 ](Projeto-02-Gestao-de-pedidos-de-compra/)
+
 ## Certificações
 
 Consulte a pasta [Certificações](Certificações) para conhecer as certificações e qualificações relevantes à minha formação profissional.
