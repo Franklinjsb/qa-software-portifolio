@@ -35,6 +35,10 @@ Projeto demonstrativo com foco na análise de requisitos e testes funcionais, di
 
 Consulte a pasta [Certificações](Certificações) para conhecer as certificações e qualificações relevantes à minha formação profissional.
 
+<a href="Certificacoes/CTFL-BSTQB.pdf">
+  <img src="https://img.shields.io/badge/🏆_CTFL-BSTQB-17365D?style=for-the-badge" />
+</a>
+
 ## Metodologia
 
 Os produtos de trabalho deste portfólio são desenvolvidos por meio de atividades práticas simuladas, com apoio de Inteligência Artificial (IA) na condução das interações e na revisão dos artefatos. As análises, decisões e validações são conduzidas pelo autor.
