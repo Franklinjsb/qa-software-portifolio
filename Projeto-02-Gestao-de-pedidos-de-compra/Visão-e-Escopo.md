@@ -19,8 +19,8 @@ O projeto tem como objetivo demonstrar a aplicação prática de técnicas de te
 O escopo inicial contempla as funcionalidades de:
 
 - Cadastro de pedidos de compra.
-- Validação dos dados de quantidade.
-- Aplicação de condições comerciais.
+- Validação dos dados de quantidade (Foi integrado a funcionalidade de aprovação e rejeição de pedidos).
+- Aplicação de condições comerciais (Foi integrada a funcionalidade de aprovação e rejeição de pedidos).
 - Aprovação e rejeição de pedidos.
 - Acompanhamento de pedidos.
 - Cancelamento e conclusão de pedidos.
